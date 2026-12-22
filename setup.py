@@ -82,7 +82,7 @@ setup(
     test_suite='nose.collector',
     install_requires=[
         'APScheduler == 3.3.1',
-        'SQLAlchemy == 1.1.4',
+        'SQLAlchemy == 1.3.0b3',
         'future == 0.15.2',
         'tornado == 4.4.2',
         'python-dateutil == 2.6',

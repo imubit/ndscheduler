@@ -84,7 +84,7 @@ setup(
         'APScheduler == 3.3.1',
         'SQLAlchemy == 1.1.4',
         'future == 0.15.2',
-        'tornado == 4.4.2',
+        'tornado == 6.6.1',
         'python-dateutil == 2.6',
     ],
     classifiers=classifiers,
